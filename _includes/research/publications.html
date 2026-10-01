@@ -1,0 +1,25 @@
+<div class="research-list">
+  {% for work in site.data.research %}
+  {% assign publication = site.publications | where: 'permalink', work.permalink | first %}
+  {% if publication %}
+  <article class="research-row{% unless work.image %} research-row-text{% endunless %}">
+    {% if work.image %}
+    <a class="research-image" href="{{ publication.paperurl }}" aria-label="Read {{ publication.title | escape }}">
+      <img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="research-copy">
+      <h3><a href="{{ publication.paperurl }}">{{ publication.title }}</a></h3>
+      {% if publication.authors %}<p class="research-authors">{{ publication.authors }}</p>{% endif %}
+      <p class="research-meta">
+        <strong>{{ publication.short_venue | default: publication.venue }} {{ publication.date | date: '%Y' }}</strong>{% if publication.status %} · {{ publication.status }}{% endif %}
+        {% if publication.tag != '' and publication.tag %} · <span class="research-rank">{{ publication.tag }}</span>{% endif %}
+        {% if publication.group == 'corresponding' %} · <strong>* Corresponding author</strong>{% elsif publication.role %} · {{ publication.role }}{% endif %}
+        {% if publication.group == 'award' %} · <span class="research-award">Best Paper Award</span>{% endif %}
+      </p>
+      <p class="research-summary">{{ work.summary | strip_html }}</p>
+    </div>
+  </article>
+  {% endif %}
+  {% endfor %}
+</div>

@@ -1,0 +1,54 @@
+- permalink: /publication/2026-cm-evs
+  image: /images/research/cm-evs.png
+  image_alt: Six panoramic RGB-D viewpoints and their coverage of an indoor scene
+  summary: 'A coverage-curated dataset of <strong>36,373 RGB-D frames</strong> across <strong>1,275 indoor scenes</strong>, connecting panoramic perception with compact, geometry-consistent 3D environments.'
+
+- permalink: /publication/2026-pathmark
+  image: /images/research/pathmark.png
+  image_alt: PathMark route alignment and contrastive separation framework
+  summary: 'Protects MoE LLMs through expert-routing watermarks, combining route alignment with contrastive learning. Verification reaches <strong>99–100%</strong> across 4 models and 3 datasets, retaining <strong>95%</strong> after 30 rounds of fine-tuning.'
+
+- permalink: /publication/2026-soda
+  image: /images/research/soda.png
+  image_alt: SODA cognitive-loop and spatial reasoning workflow
+  summary: 'Constructed <strong>143,000 synthetic QA pairs</strong> and trained Qwen3-4B/14B with SFT and GRPO for pure-text spatial reasoning. Qwen3-4B accuracy improved from <strong>34.5% to 76.8%</strong> on the SPOD-Bench CMM multi-turn task.'
+
+- permalink: /publication/2026-vla-bit-flip
+  image: /images/research/vla-bit-flip.png
+  image_alt: Fixed-direction manifold-escape attack on a vision-language-action policy
+  summary: 'Studies weight-integrity vulnerabilities across <strong>4 VLA variants and 3 action-head families</strong>. Three selected logical INT8 bit flips reduced OpenVLA success from <strong>88% to 0%</strong> in 50 LIBERO-Spatial simulation trials; also investigates localized protection.'
+
+- permalink: /publication/2026-skillreducer
+  image: /images/research/skillreducer.png
+  image_alt: SkillReducer description minimization and skill-body compression pipeline
+  summary: 'Optimizes LLM Agent skills for token efficiency. Across <strong>600 skills and 3,000 tasks</strong>, reduces description and body tokens by <strong>48% and 39%</strong>, while improving the evaluated task score from 0.722 to 0.742.'
+
+- permalink: /publication/2025-triple-backdoor
+  image: /images/research/triba.png
+  image_alt: TriBA framework for spatial frequency and feature-domain stealth
+  summary: 'Develops TriBA to hide backdoor triggers in the <strong>spatial, frequency, and feature domains</strong>, combining frequency-domain transformations with feature-space alignment. Evaluated on four datasets to study attack effectiveness and stealthiness.'
+
+- permalink: /publication/2024-frequency-iot
+  image: /images/research/frequency-iot.png
+  image_alt: DEST high-frequency trigger embedding and frequency-restriction pipeline
+  summary: 'Develops DEST for AI-based consumer IoT, combining <strong>wavelet and Fourier transforms with singular-value embedding</strong> to construct strong triggers. Frequency restrictions conceal their traces, enabling stealthy backdoors in both spatial and frequency domains.'
+
+- permalink: /publication/2024-energy-defense
+  image: /images/research/ebba.png
+  image_alt: Energy-based backdoor detection and purification workflow
+  summary: 'Develops EBBA/EBBA+ to detect backdoored models without <strong>task-specific samples</strong> and remove backdoors without <strong>model retraining</strong>, using energy statistics and transferred-energy analysis.'
+
+- permalink: /publication/2024-recolorization
+  image: /images/research/rc-attack-defense.png
+  image_alt: Multi-channel recolorization attack and reconstruction defense framework
+  summary: 'Studies backdoor attack and defense from a multi-channel perspective. RC-Attack embeds triggers in color channels, while RC-Defense reconstructs color and lightness channels to suppress poisoned behavior.'
+
+- permalink: /publication/2024-dual-backdoor
+  image: /images/research/duba.png
+  image_alt: DUBA dual spatial and frequency stealthy backdoor pipeline
+  summary: 'Builds a dual-stealthy backdoor that hides triggers in both the <strong>spatial and frequency domains</strong>, studying how transformations affect trigger visibility and resistance to defenses.'
+
+- permalink: /publication/2024-federated-privacy
+  image: /images/research/ictc-best-paper.jpg
+  image_alt: ICTC 2024 Best Paper Award certificate for Lightweight Privacy Protection Against Channel-Level Gradient Leakage Attack in Federated Learning
+  summary: 'Studies channel-level gradient leakage in federated learning and develops lightweight privacy protection. Received the <strong>ICTC 2024 Best Paper Award</strong>.'

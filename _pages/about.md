@@ -1,62 +1,47 @@
 ---
+layout: academic
 permalink: /
-title: "About me"
-author_profile: true
-redirect_from: 
+title: "Research"
+description: "Yudong Gao, second-year Ph.D. student at the Hong Kong University of Science and Technology. AI security, trustworthy language models and agents, and embodied intelligence."
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a first-year Ph.D. student in Computer Science and Engineering at the **Hong Kong University of Science and Technology (HKUST)**, advised by [Prof. Shuai Wang](https://home.cse.ust.hk/~shuaiw/). I completed a combined B.Eng.–M.Eng. program at the China University of Petroleum (East China) under Prof. Honglong Chen, and was previously a Research Assistant at the College of William & Mary with Prof. Huajie Shao (2023–2024).
+<section class="hero" aria-labelledby="name">
+  <div>
+    <h1 id="name">Yudong Gao</h1>
+    <p class="hero-intro">I am a second-year Ph.D. student in Computer Science and Engineering at the <strong>Hong Kong University of Science and Technology (HKUST)</strong>, advised by <a href="https://home.cse.ust.hk/~shuaiw/">Prof. Shuai Wang</a>.</p>
+    <p class="hero-background">I completed a combined B.Eng.–M.Eng. program at the China University of Petroleum (East China) under Prof. Honglong Chen, and was previously a Research Assistant at the College of William &amp; Mary with Prof. Huajie Shao (2023–2024).</p>
+    <p class="hero-focus">My research focuses on AI security, trustworthy language models and agents, and embodied intelligence.</p>
+    <div class="hero-links">
+      <a class="primary-link" href="#research">Explore research →</a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar ↗</a>
+      <a href="https://github.com/ifen1">GitHub ↗</a>
+      <a href="mailto:{{ site.author.email }}">Email ↗</a>
+    </div>
+  </div>
+  <div class="portrait-frame"><img class="portrait" src="{{ '/images/profile-anime.png' | relative_url }}" alt="Anime-style portrait of Yudong Gao" width="1254" height="1254" fetchpriority="high"></div>
+</section>
 
-Research
-======
-My research journey began with the security of deep neural networks — studying stealthy backdoors that hide across the spatial, frequency, and feature domains, and the defenses that counter them without task-specific data or retraining. As large language models and agents became the new substrate of AI, I carried the same questions forward: protecting the intellectual property of Mixture-of-Expert LLMs, making agents more token-efficient and reliable, and probing how far pure-text reasoning can reach. I am now extending these trustworthiness and security questions to **embodied AI** — agents that perceive and act in the physical world.
+<section class="news" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <div class="news-list">
+    <div class="news-entry">
+      <time class="news-date" datetime="2026-09">Sep 2026</time>
+      <p><a href="https://arxiv.org/abs/2605.15597">CM-EVS</a> accepted to <strong>NeurIPS 2026</strong>.</p>
+    </div>
+    <div class="news-entry">
+      <time class="news-date" datetime="2026-04">Apr 2026</time>
+      <p><a href="https://arxiv.org/abs/2607.03688">PathMark</a> accepted to <strong>ACM CCS 2026</strong>.</p>
+    </div>
+  </div>
+</section>
 
-AI Security · LLM & Agent Security · Embodied AI Security · Trustworthy Machine Learning
+<section id="research" class="section" aria-labelledby="research-heading">
+  <div class="section-heading"><h2 id="research-heading">Selected Research</h2><a href="{{ site.author.googlescholar }}">Google Scholar ↗</a></div>
+  {% include research/publications.html %}
+</section>
 
-<h1 id="publications" style="border-bottom:1px solid #f2f3f3;padding-bottom:0.5em;margin-bottom:0.8em;">Publications <a href="https://scholar.google.com/citations?user=Zl_y8koAAAAJ" target="_blank" rel="noopener" style="font-size:0.5em;font-weight:400;vertical-align:middle;">[full list]</a></h1>
-{% assign pre = site.publications | where: "group", "preprint" | sort: "date" | reverse %}
-{% for post in pre %}
-<p style="margin-bottom:0.9em;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}</b></a>{% else %}<b>{{ post.title }}</b>{% endif %}<br>
-<span style="font-size:0.92em;">{{ post.authors }}. <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}.{% if post.tag and post.tag != "" %} <span style="background:#14507a;color:#fff;font-weight:700;font-size:0.78em;letter-spacing:0.4px;padding:2px 7px;border-radius:4px;vertical-align:middle;">{{ post.tag }}</span>{% endif %}</span>
-</p>
-{% endfor %}
-
-{% assign mains = site.publications | where: "group", "main" | sort: "date" | reverse %}
-{% for post in mains %}
-<p style="margin-bottom:0.9em;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}</b></a>{% else %}<b>{{ post.title }}</b>{% endif %}<br>
-<span style="font-size:0.92em;">{{ post.authors }}. <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}.{% if post.tag and post.tag != "" %} <span style="background:#14507a;color:#fff;font-weight:700;font-size:0.78em;letter-spacing:0.4px;padding:2px 7px;border-radius:4px;vertical-align:middle;">{{ post.tag }}</span>{% endif %}</span>
-</p>
-{% endfor %}
-
-{% assign corr = site.publications | where: "group", "corresponding" | sort: "date" | reverse %}
-{% for post in corr %}
-<p style="margin-bottom:0.9em;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}</b></a>{% else %}<b>{{ post.title }}</b>{% endif %}<br>
-<span style="font-size:0.92em;">{% if post.authors and post.authors != "" %}{{ post.authors }}. {% endif %}<i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}. <b>corresponding author</b>{% if post.tag and post.tag != "" %} <span style="background:#14507a;color:#fff;font-weight:700;font-size:0.78em;letter-spacing:0.4px;padding:2px 7px;border-radius:4px;vertical-align:middle;">{{ post.tag }}</span>{% endif %}</span>
-</p>
-{% endfor %}
-
-{% assign awd = site.publications | where: "group", "award" | sort: "date" | reverse %}
-{% for post in awd %}
-<p style="margin-bottom:0.9em;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}</b></a>{% else %}<b>{{ post.title }}</b>{% endif %}<br>
-<span style="font-size:0.92em;">{{ post.authors }}. <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}. <span style="background:#b04a1f;color:#fff;font-weight:700;font-size:0.78em;letter-spacing:0.4px;padding:2px 7px;border-radius:4px;vertical-align:middle;">Best Paper Award</span></span>
-</p>
-{% endfor %}
-
-Honors & Awards
-======
-* **National Scholarship** (Top 1%, ×3), Ministry of Education — 2020, 2021 & 2024
-* **Outstanding Undergraduate Thesis** — 2025
-* **Best Paper Award**, ICTC — 2024
-* **First Prize**, Chinese Mathematics Competitions (CMC) — 2020
-
-Academic Service
-======
-* **Journal Reviewer:** IEEE TIFS, IEEE TDSC, IEEE TNNLS, Pattern Recognition, ESWA, EAAI
-* **Conference Reviewer:** NeurIPS, ACM MM
-* **Sub-reviewer:** ACM CCS, USENIX Security, FSE
+{% include research/service.html %}
