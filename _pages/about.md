@@ -26,15 +26,16 @@ redirect_from:
 </section>
 
 <section class="news" aria-labelledby="news-heading">
-  <h2 id="news-heading">News</h2>
   <div class="news-list">
     <div class="news-entry">
+      <h2 id="news-heading" class="news-label">News</h2>
       <time class="news-date" datetime="2026-09">Sep 2026</time>
-      <p><a href="https://arxiv.org/abs/2605.15597">CM-EVS</a> accepted to <strong>NeurIPS 2026</strong>.</p>
+      <p><a href="https://arxiv.org/abs/2605.15597">CM-EVS</a> accepted to <strong>NeurIPS 2026</strong>. 🎉</p>
     </div>
     <div class="news-entry">
+      <span class="news-label">News</span>
       <time class="news-date" datetime="2026-04">Apr 2026</time>
-      <p><a href="https://arxiv.org/abs/2607.03688">PathMark</a> accepted to <strong>ACM CCS 2026</strong>.</p>
+      <p><a href="https://arxiv.org/abs/2607.03688">PathMark</a> accepted to <strong>ACM CCS 2026</strong>. 🎉</p>
     </div>
   </div>
 </section>

@@ -1,8 +1,22 @@
-# Personal homepage design QA — revision 7
+# Personal homepage design QA — revision 9
 
 final result: passed
 
-## Latest revision: all text black
+## Latest revision: individual News labels and celebration
+
+- Each of the two news entries now begins with its own News label and ends with the owner-selected 🎉 emoji. The first label retains the semantic section heading; the second is a matching visual label.
+- Desktop rows share label/date/description columns; mobile places News and the date together above the acceptance message. Dates, links and acceptance details are unchanged, with the existing black-and-blue typography retained.
+- Browser checks confirm two News labels, two messages ending in 🎉, aligned desktop columns and no desktop/mobile overflow. Source: `tmp/design-qa/revision-8/desktop-full.png`; implementation: `tmp/design-qa/revision-9/desktop-full.png`. Matching focused crops in `comparison-news.jpg` were opened and visually reviewed.
+- Jekyll build and `git diff --check` pass. Temporary viewport override reset and local preview retained. Deployment status is tracked separately in GitHub Actions.
+
+## Previous revision: blue accents with black body text
+
+- Restored blue hyperlinks, CCF-A and award labels, plus blue outline/text for Explore research. Kept body copy, paper titles, author lists, dates, venue/role labels, reviewers and copyright pure black; no gray text restored.
+- Source: `tmp/design-qa/revision-7/desktop.jpg`. Implementation: `tmp/design-qa/revision-8/desktop-full.png` (1280 × 3550). Before/after comparison uses matching 1280 × 1106 top crops without resampling; `comparison-desktop.jpg` was opened and visually reviewed.
+- Read-only browser inspection finds only black `rgb(0, 0, 0)` and blue `rgb(9, 105, 218)` HTML text. Author/date text remains black; hyperlinks and rank labels are blue. Desktop and 390px mobile checks show no horizontal overflow.
+- Layout, font sizes, images and content remain unchanged. Jekyll build and `git diff --check` pass. Preview server restarted after its previous process stopped; temporary viewport override reset. This revision is local only, not committed or pushed.
+
+## Previous revision: all text black
 
 - Changed all HTML text to pure black, including body copy, author lists, dates, venue/role labels, CCF-A labels, award labels, reviewers, footer and hyperlinks. Paper figures and the portrait remain unchanged.
 - Replaced the blue CTA fill/white label with a white button, black border and black label so its text also meets the owner's all-black request without losing contrast. Hover uses a light background; focus outline is black.
