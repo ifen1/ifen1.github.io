@@ -1,8 +1,23 @@
-# Personal homepage design QA — revision 9
+# Personal homepage design QA — revision 11
 
 final result: passed
 
-## Latest revision: individual News labels and celebration
+## Latest revision: SkillReducer first in Selected Research
+
+- Moved the existing SkillReducer entry to the beginning of `_data/research.yml`. All eleven papers remain; the relative order of the other ten papers is unchanged. Both homepage and publication listing use the new order.
+- Build and generated HTML checks pass for both listings. Browser confirms SkillReducer is first, with `ICSE 2027 · Accepted · CCF-A · First author`, eleven retained entries and no desktop overflow. Existing news, metadata, typography and image assets remain unchanged.
+- Preview opened at `http://127.0.0.1:4000/#research`. Screenshot: `tmp/design-qa/revision-11/skillreducer-first.jpg`; matching first-row crops in `comparison-research.jpg` were opened and visually reviewed against revision 10. Viewport override reset. Deployment status is tracked separately in GitHub Actions.
+
+## Previous revision: SkillReducer accepted to ICSE 2027
+
+- Owner confirmed acceptance on October 20, 2026. Added the newest News row: `Oct 2026 — SkillReducer accepted to ICSE 2027. 🎉`, retaining an individual News label for all three entries.
+- Updated SkillReducer from an arXiv preprint to `ICSE 2027 · Accepted · CCF-A · First author` on the homepage and publication listing. Preserved the title, authors, arXiv URL, research image, summary and stable permalink.
+- Stored the conference year separately from the 2026 acceptance date. Shared research rendering uses the explicit conference year when present; detail/archive templates distinguish accepted work from published work. Citation now uses ICSE 2027.
+- Generated HTML checks pass for eleven retained research entries, eight individual CCF-A labels, three newest-first News entries with 🎉, the exact acceptance date and the accepted-not-published detail page. No aggregate publication-count sentence was added to the homepage.
+- Browser checks at 1422px and 390px confirm the new News row, correct SkillReducer metadata and no horizontal overflow. Screenshot evidence: `tmp/design-qa/revision-10/desktop-full.png` and `news-preview.jpg`. `comparison-news.jpg` compares matching News-region crops against revision 9 without resampling; it was opened and visually reviewed.
+- Existing typography, black body text, blue links/labels and all research imagery remain unchanged. Jekyll build and `git diff --check` pass. Viewport override reset and local preview retained. Not committed or pushed in this revision.
+
+## Previous revision: individual News labels and celebration
 
 - Each of the two news entries now begins with its own News label and ends with the owner-selected 🎉 emoji. The first label retains the semantic section heading; the second is a matching visual label.
 - Desktop rows share label/date/description columns; mobile places News and the date together above the acceptance message. Dates, links and acceptance details are unchanged, with the existing black-and-blue typography retained.

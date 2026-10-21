@@ -1,3 +1,8 @@
+- permalink: /publication/2026-skillreducer
+  image: /images/research/skillreducer.png
+  image_alt: SkillReducer description minimization and skill-body compression pipeline
+  summary: 'Optimizes LLM Agent skills for token efficiency. Across <strong>600 skills and 3,000 tasks</strong>, reduces description and body tokens by <strong>48% and 39%</strong>, while improving the evaluated task score from 0.722 to 0.742.'
+
 - permalink: /publication/2026-cm-evs
   image: /images/research/cm-evs.png
   image_alt: Six panoramic RGB-D viewpoints and their coverage of an indoor scene
@@ -17,11 +22,6 @@
   image: /images/research/vla-bit-flip.png
   image_alt: Fixed-direction manifold-escape attack on a vision-language-action policy
   summary: 'Studies weight-integrity vulnerabilities across <strong>4 VLA variants and 3 action-head families</strong>. Three selected logical INT8 bit flips reduced OpenVLA success from <strong>88% to 0%</strong> in 50 LIBERO-Spatial simulation trials; also investigates localized protection.'
-
-- permalink: /publication/2026-skillreducer
-  image: /images/research/skillreducer.png
-  image_alt: SkillReducer description minimization and skill-body compression pipeline
-  summary: 'Optimizes LLM Agent skills for token efficiency. Across <strong>600 skills and 3,000 tasks</strong>, reduces description and body tokens by <strong>48% and 39%</strong>, while improving the evaluated task score from 0.722 to 0.742.'
 
 - permalink: /publication/2025-triple-backdoor
   image: /images/research/triba.png

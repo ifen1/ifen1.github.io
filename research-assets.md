@@ -35,6 +35,6 @@ ICTC's award is independently listed by the official conference: https://2024.ic
 
 ## Content and privacy
 
-All eleven previously selected papers are rendered from the existing publication metadata and `_data/research.yml`. CM-EVS NeurIPS 2026 acceptance and corresponding authorship are owner-confirmed. Seven CCF-A labels include accepted work. CertMoE is not presented as accepted.
+All eleven previously selected papers are rendered from the existing publication metadata and `_data/research.yml`. CM-EVS NeurIPS 2026 acceptance and corresponding authorship are owner-confirmed. SkillReducer's ICSE 2027 acceptance was confirmed by the owner on October 20, 2026; its conference year is stored separately from the acceptance date. Eight CCF-A labels include accepted work. ICSE's CCF-A classification follows its official CCF directory entry: https://www.ccf.org.cn/c/2017-03-15/587317.shtml. CertMoE is not presented as accepted.
 
 The homepage restores the original education biography, removes the separate experience and publication sections, and retains only three honors. CV navigation and the generated web CV are removed. Private phone details and job-specific resume documents are not published.
