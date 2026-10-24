@@ -1,8 +1,16 @@
-# Personal homepage design QA — revision 11
+# Personal homepage design QA — revision 12
 
 final result: passed
 
-## Latest revision: SkillReducer first in Selected Research
+## Latest revision: add CertMoE preprint
+
+- Added CertMoE from arXiv:2610.29395v1, submitted October 21, 2026. Verified its title and seven-author order against the paper; Yudong Gao is the second author. Displayed as `arXiv preprint 2026 · Second author`, without an acceptance claim or CCF-A label.
+- Kept SkillReducer first and placed CertMoE second. All eleven existing papers and their relative order remain unchanged. Homepage and publication listing now contain twelve entries, while the eight CCF-A labels and three acceptance News entries remain unchanged.
+- Extracted the complete framework diagram from PDF page 5, Figure 3, into `images/research/certmoe.png` (1100 × 339). Original labels and proportions are retained; caption and surrounding prose are excluded. The extracted figure was visually inspected. Summary describes routing containment, induced sub-network prediction stability, three models, two datasets and the certification-coverage trade-off without claiming universal zero violations.
+- Build, generated HTML checks and `git diff --check` pass. Browser checks at 1422px and 390px confirm the second-row metadata, working arXiv destination, loaded 1100px image, twelve entries and no horizontal overflow. No layout, font, color or unrelated content changes.
+- Evidence: `tmp/design-qa/revision-12/desktop-full.png` and `certmoe-preview.jpg`. The matching second-row crops in `comparison-certmoe.jpg` were opened and visually reviewed against revision 11. Temporary viewport override reset; local preview retained. Deployment status is tracked separately in GitHub Actions.
+
+## Previous revision: SkillReducer first in Selected Research
 
 - Moved the existing SkillReducer entry to the beginning of `_data/research.yml`. All eleven papers remain; the relative order of the other ten papers is unchanged. Both homepage and publication listing use the new order.
 - Build and generated HTML checks pass for both listings. Browser confirms SkillReducer is first, with `ICSE 2027 · Accepted · CCF-A · First author`, eleven retained entries and no desktop overflow. Existing news, metadata, typography and image assets remain unchanged.

@@ -3,6 +3,11 @@
   image_alt: SkillReducer description minimization and skill-body compression pipeline
   summary: 'Optimizes LLM Agent skills for token efficiency. Across <strong>600 skills and 3,000 tasks</strong>, reduces description and body tokens by <strong>48% and 39%</strong>, while improving the evaluated task score from 0.722 to 0.742.'
 
+- permalink: /publication/2026-certmoe
+  image: /images/research/certmoe.png
+  image_alt: CertMoE input masking, routing-containment certification, induced sub-network certification, and final certified radius
+  summary: 'Certifies MoE LLMs by combining expert-routing containment with prediction stability of the induced sub-network. Evaluated on 3 MoE models and 2 text-classification datasets, improving certificate reliability under adversarial perturbations while exposing the trade-off with certification coverage.'
+
 - permalink: /publication/2026-cm-evs
   image: /images/research/cm-evs.png
   image_alt: Six panoramic RGB-D viewpoints and their coverage of an indoor scene
