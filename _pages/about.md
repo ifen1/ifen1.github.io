@@ -29,6 +29,11 @@ redirect_from:
   <div class="news-list">
     <div class="news-entry">
       <h2 id="news-heading" class="news-label">News</h2>
+      <time class="news-date" datetime="2026-12">Dec 2026</time>
+      <p>Two papers accepted to <strong>AAAI 2027</strong>. 🎉</p>
+    </div>
+    <div class="news-entry">
+      <span class="news-label">News</span>
       <time class="news-date" datetime="2026-10-20">Oct 2026</time>
       <p><a href="https://arxiv.org/abs/2603.29919">SkillReducer</a> accepted to <strong>ICSE 2027</strong>. 🎉</p>
     </div>
