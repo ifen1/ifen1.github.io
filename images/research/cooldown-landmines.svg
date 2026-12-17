@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 328">
+  <rect x="1" y="1" width="638" height="326" rx="12" fill="#f8fafc" stroke="#dce5ed" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#202020">
+    <text x="32" y="55" font-size="29" font-weight="600">Fallbacks after backend recovery</text>
+    <text x="32" y="92" font-size="21">Controlled comparison across five paired runs</text>
+    <text x="32" y="148" font-size="24">Shared cooldown</text>
+    <text x="608" y="148" font-size="24" font-weight="600" text-anchor="end">54 / 60</text>
+    <rect x="32" y="164" width="576" height="20" rx="6" fill="#e4ebf2"/>
+    <rect x="32" y="164" width="518.4" height="20" rx="6" fill="#6589a5"/>
+    <text x="32" y="239" font-size="24">Tenant-scoped cooldown</text>
+    <text x="608" y="239" font-size="24" font-weight="600" text-anchor="end">0 / 60</text>
+    <rect x="32" y="255" width="576" height="20" rx="6" fill="#e4ebf2"/>
+  </g>
+</svg>
