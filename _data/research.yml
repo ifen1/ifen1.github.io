@@ -4,8 +4,8 @@
   summary: 'Optimizes LLM Agent skills for token efficiency. Across <strong>600 skills and 3,000 tasks</strong>, reduces description and body tokens by <strong>48% and 39%</strong>, while improving the evaluated task score from 0.722 to 0.742.'
 
 - permalink: /publication/2026-cooldown-landmines
-  image: /images/research/cooldown-landmines.svg
-  image_alt: 'Fallbacks after backend recovery: 54 of 60 with shared cooldowns versus 0 of 60 with tenant-scoped cooldowns'
+  image: /images/research/cooldown-landmines.png
+  image_alt: 'Two shared cooldown isolation failures in LLM gateways and the proposed origin check and tenant scoping mitigations'
   summary: 'Studies tenant isolation in LLM gateways with shared failure state. In controlled tests, tenant-scoped cooldowns reduced fallback after backend recovery from 54/60 to 0/60.'
 
 - permalink: /publication/2026-certmoe
